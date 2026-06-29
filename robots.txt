@@ -1,0 +1,8 @@
+# *
+User-agent: *
+
+# Host
+Host: https://www.ciamindustrie.com
+
+# Sitemaps
+Sitemap: https://www.ciamindustrie.com/sitemap_index.xml
